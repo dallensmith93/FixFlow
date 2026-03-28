@@ -1,0 +1,53 @@
+# --- Secrets & environment (never commit real keys) ---
+.env
+.envrc
+.env.*
+!.env.example
+!**/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+id_rsa
+id_rsa.pub
+*.keystore
+secrets/
+credentials.json
+*credentials*.json
+service-account*.json
+.google-creds.json
+.aws/credentials
+
+# --- Python ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg
+
+# --- Node / frontend ---
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# --- Logs (may contain tokens) ---
+*.log
+logs/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# --- Local tooling ---
+.idea/
+*.local
